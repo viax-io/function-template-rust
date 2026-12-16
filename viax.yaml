@@ -1,0 +1,5 @@
+function:
+  type: FUNCTION
+  name: your_function_name_here
+  runtime: Rust2024
+  version: 1.0.0

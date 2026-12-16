@@ -1,0 +1,23 @@
+[package]
+name = "event-handler"
+version = "0.1.0"
+edition = "2024"
+description = "Rust CloudEvent Handler"
+license = "Apache-2.0"
+publish = false
+
+# Fixed library name, so that the package can be renamed without code changes.
+[lib]
+name = "function"
+
+[dependencies]
+axum = "0.8.9"
+cloudevents-sdk = { version = "0.9.0", features = ["axum"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1.54.1", features = ["full"] }
+uuid = { version = "1.29.0", features = ["v4"] }
+
+[dev-dependencies]
+http-body-util = "0.1"
+tower = { version = "0.5", features = ["util"] }
